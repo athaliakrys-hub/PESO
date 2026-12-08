@@ -30,7 +30,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cached_network_image: ^3.4.1 # Shared persistent image cache
+  cached_network_image: ^4.1.1 # Shared persistent image cache
   flutter_cache_manager: ^3.4.2
   file_picker: ^8.1.2
   flutter_secure_storage: ^10.3.4
